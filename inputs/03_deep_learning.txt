@@ -1,0 +1,64 @@
+Documento: Deep Learning e Redes Neurais
+
+Deep Learning é um subcampo do Machine Learning que utiliza redes neurais artificiais com múltiplas camadas (layers) para aprender representações complexas de dados.
+
+HISTÓRIA DAS REDES NEURAIS:
+
+As redes neurais foram inspiradas no cérebro humano. Cada neurônio artificial recebe inputs, aplica uma função de ativação, e passa o resultado para o próximo. Com muitos neurônios e camadas, conseguem aprender padrões muito complexos.
+
+ARQUITETURA BÁSICA:
+
+Camada de Entrada → Camadas Ocultas → Camada de Saída
+
+Cada camada contém múltiplos neurônios. A profundidade (número de camadas) define o "depth" do Deep Learning.
+
+TIPOS DE REDES:
+
+1. Feedforward Networks (MLPs)
+   - Dados fluem em uma direção
+   - Uso geral: classificação, regressão
+   - Simples e versátil
+
+2. Convolutional Neural Networks (CNNs)
+   - Especializadas em processamento de imagens
+   - Usam convolução para extrair features
+   - Excelente para visão computacional
+
+3. Recurrent Neural Networks (RNNs)
+   - Processam sequências
+   - Memória de passos anteriores (LSTM, GRU)
+   - Ideais para séries temporais e NLP
+
+4. Transformers
+   - Baseados em atenção (attention mechanism)
+   - Revolucionaram NLP
+   - Usados em modelos como GPT e BERT
+
+FUNÇÕES DE ATIVAÇÃO:
+
+- ReLU (Rectified Linear Unit): Mais comum, simples
+- Sigmoid: Valores entre 0 e 1, para classificação binária
+- Tanh: Valores entre -1 e 1
+- Softmax: Para multi-classes
+
+TREINAMENTO:
+
+1. Forward Pass: Dados passam pela rede
+2. Cálculo de Loss: Diferença entre predição e verdadeiro
+3. Backward Pass: Calcular gradientes com backpropagation
+4. Otimização: Ajustar pesos com otimizadores (SGD, Adam, etc)
+
+DESAFIOS:
+
+- Requer muitos dados
+- Computacionalmente intensivo (requer GPU)
+- Risco de overfitting com muitos parâmetros
+- Black box (difícil interpretar decisões)
+- Instabilidade no treinamento
+
+APLICAÇÕES:
+
+- Visão Computacional: Classificação de imagens, detecção de objetos
+- NLP: Tradução automática, análise de sentimento
+- Geração: Imagens (GANs), texto (LLMs)
+- Sistemas Autônomos: Carros, drones

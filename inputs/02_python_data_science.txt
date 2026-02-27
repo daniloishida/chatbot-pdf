@@ -1,0 +1,76 @@
+Documento: Python para Data Science
+
+Python é a linguagem mais popular para Data Science e Machine Learning. Sua simplicidade, ampla biblioteca de ferramentas e grande comunidade a tornam ideal para projetos de IA.
+
+PRINCIPAIS BIBLIOTECAS:
+
+1. NumPy
+   - Operações numéricas e álgebra linear
+   - Trabalhar com arrays multidimensionais
+   - Otimizado para performance
+
+2. Pandas
+   - Manipulação de dados tabulares
+   - DataFrames e Series
+   - Leitura/escrita de diferentes formatos
+
+3. Matplotlib e Seaborn
+   - Visualização de dados
+   - Gráficos estáticos e interativos
+
+4. Scikit-learn
+   - Algoritmos de Machine Learning
+   - Pré-processamento de dados
+   - Avaliação de modelos
+
+5. TensorFlow e PyTorch
+   - Deep Learning
+   - Redes Neurais
+   - Processamento em larga escala com GPUs
+
+AMBIENTE DE DESENVOLVIMENTO:
+
+- Jupyter Notebooks: Ideal para exploração e prototipagem
+- IDEs: VSCode, PyCharm para produção
+- Virtual Environments: Manter dependências isoladas
+- Anaconda: Distribuição com muitas bibliotecas pré-instaladas
+
+BOM PRÁTICAS:
+
+1. Usar virtual environments para cada projeto
+2. Documentar código com comentários e docstrings
+3. Versionamento com Git
+4. Testes automatizados
+5. Logging para monitoramento
+6. Usar type hints para melhor código
+7. PEP 8 style guide para consistência
+
+EXEMPLO BÁSICO:
+
+```python
+import pandas as pd
+import numpy as np
+from sklearn.linear_model import LinearRegression
+
+# Carregar dados
+df = pd.read_csv('dados.csv')
+
+# Preparar features e target
+X = df[['feature1', 'feature2']]
+y = df['target']
+
+# Treinar modelo
+model = LinearRegression()
+model.fit(X, y)
+
+# Fazer predição
+predicao = model.predict([[1.0, 2.0]])
+```
+
+COMUNIDADE E RECURSOS:
+
+- Stack Overflow: Respostas para dúvidas técnicas
+- Kaggle: Competições e datasets
+- Medium: Artigos sobre ML
+- GitHub: Projetos open-source
+- Cursos online: Coursera, Udacity, etc

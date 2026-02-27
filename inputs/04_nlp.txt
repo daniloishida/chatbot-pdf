@@ -1,0 +1,94 @@
+Documento: Processamento de Linguagem Natural (NLP)
+
+Natural Language Processing (NLP) é um campo da IA que se concentra em permitir computadores a compreender, interpretar e gerar linguagem humana de forma significativa.
+
+DESAFIOS DO NLP:
+
+1. Ambiguidade
+   - Palavras com múltiplos significados
+   - Contexto determina interpretação
+
+2. Idiomas Diferentes
+   - Estruturas gramaticais distintas
+   - Nuances culturais
+
+3. Variações Linguísticas
+   - Gírias, sotaques, abreviações
+   - Entonação em áudio
+
+TÉCNICAS FUNDAMENTAIS:
+
+1. Tokenização
+   - Dividir texto em palavras/tokens
+   - Preparação para processamento
+
+2. Stemming e Lemmatização
+   - Reduzir palavras à raiz
+   - "correntes" → "corrent"
+
+3. Embeddings
+   - Representar palavras como vetores
+   - Capturar significado semântico
+   - Word2Vec, GloVe, FastText
+
+4. Modelos de Linguagem
+   - Predizer próxima palavra
+   - Base para GPT, BERT
+
+ARQUITETURAS IMPORTANTES:
+
+1. Bag of Words
+   - Simples, contar frequência
+   - Perde ordem das palavras
+
+2. TF-IDF
+   - Pesar importância de palavras
+   - Melhor que BoW
+
+3. Recurrent Networks (LSTM, GRU)
+   - Processar sequências
+   - Manter contexto
+   
+4. Transformers e Attention
+   - Revolucionaram NLP
+   - Muito mais eficientes
+   - Modelos como GPT-3, BERT
+
+TAREFAS COMUNS:
+
+1. Classificação de Texto
+   - Análise de sentimento (positivo/negativo)
+   - Detecção de spam
+   - Categorização de documentos
+
+2. Named Entity Recognition (NER)
+   - Identificar pessoas, lugares, datas
+   - Útil para extração de informação
+
+3. Tradução Automática
+   - Traduzer entre idiomas
+   - Modelos seq2seq
+
+4. Question Answering
+   - Responder perguntas sobre texto
+   - Combining retrieval + generation
+
+5. Sumarização
+   - Gerar resumo de documento
+   - Abstractive ou extractive
+
+MODELOS STATE-OF-THE-ART:
+
+- GPT-3/GPT-4: Modelos generativos
+- BERT: Modelos bidirecionais
+- T5: Texto para texto
+- LSTM/Transformer: Fundações
+
+APLICAÇÕES PRÁTICAS:
+
+- Chatbots e assistentes (como este sistema!)
+- Tradução automática
+- Análise de sentimento em redes sociais
+- Busca e recomendação
+- Extração de informação de documentos
+- Correção automática de ortografia

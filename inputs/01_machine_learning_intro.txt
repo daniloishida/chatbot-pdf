@@ -1,0 +1,45 @@
+Documento: Introdução ao Machine Learning
+
+Machine Learning é um campo da Inteligência Artificial que permite sistemas aprendem padrões em dados sem serem explicitamente programados. É uma revolução tecnológica que está transformando como processamos informações e tomamos decisões.
+
+HISTÓRIA E EVOLUÇÃO:
+
+O conceito de Machine Learning surgiu na década de 1950, mas só ganhou força com o aumento do poder computacional e disponibilidade de dados nos últimos anos. Hoje, ML está em toda parte: recomendações, reconhecimento facial, carros autônomos, etc.
+
+TIPOS DE MACHINE LEARNING:
+
+1. Aprendizado Supervisionado
+   - Dados com labels/respostas
+   - Exemplos: Classificação, Regressão
+   - Usado quando temos dados de treino com respostas conhecidas
+
+2. Aprendizado Não-Supervisionado
+   - Dados sem labels
+   - Exemplos: Clustering, Redução de dimensionalidade
+   - Usado para descobrir padrões nos dados
+
+3. Aprendizado por Reforço
+   - Agente aprende interagindo com ambiente
+   - Exemplos: Robótica, Jogos, Otimização
+   - Usado quando queremos otimizar ações
+
+CONCEITOS FUNDAMENTAIS:
+
+- Features: Variáveis de entrada
+- Target: Variável que queremos prever
+- Overfitting: Modelo memoriza dados ao invés de generalizar
+- Underfitting: Modelo muito simples, não captura padrões
+- Validação: Testar em dados não vistos durante treinamento
+
+PROCESSO TÍPICO:
+
+1. Coleta de dados
+2. Exploração de dados (EDA)
+3. Preparação e limpeza
+4. Feature engineering
+5. Seleção de modelo
+6. Treinamento
+7. Avaliação
+8. Tuning de hiperparâmetros
+9. Deploy
+10. Monitoramento
